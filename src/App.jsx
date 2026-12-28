@@ -15,7 +15,7 @@ import Navbar from "./components/student/Navbar";
 
 const App = () => {
   return (
-    <div className="text-[#202124] min-h-screen bg-[#F5F7FF]">
+    <div className="text-[#49365F] min-h-screen bg-[#F8F4FF]">
       <Navbar />
 
       <Routes>

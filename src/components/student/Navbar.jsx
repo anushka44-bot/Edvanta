@@ -13,7 +13,10 @@ const Navbar = () => {
   const { user } = useUser();
 
   return (
-    <div className="flex items-center justify-between px-4 sm:px-10 md:px-14 lg:px-36 border-b border-[#E9DDF7] py-4 bg-[#F1E8FF]">
+    <div
+      style={{ backgroundColor: "#E9D5FF" }}
+      className="relative z-10 flex items-center justify-between px-4 sm:px-10 md:px-14 lg:px-36 border-b border-[#D8BFF5] py-4"
+    >
       {/* Logo */}
       <Link to="/" className="flex items-center gap-2">
         <img
