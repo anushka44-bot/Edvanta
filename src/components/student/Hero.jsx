@@ -1,5 +1,6 @@
 import React from "react";
 import { assets } from "../../assets/assets";
+import SearchBar from "./SearchBar";
 
 const Hero = () => {
   return (
@@ -27,6 +28,7 @@ const Hero = () => {
         Learn from inspiring educators and build the skills to create your
         future with Edvanta.
       </p>
+      <SearchBar />
     </div>
   );
 };
